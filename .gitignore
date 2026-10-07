@@ -1,0 +1,28 @@
+# Local environments and caches
+.venv/
+venv/
+myenv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+
+# Collected participant data and generated outputs
+dataset*/
+live_eval_dataset/
+experiments/
+generated_experiments/
+outputs/
+run_debug_captures/
+arduino_build/
+arduino-cli.yaml
+*.log
+models/**/live_eval_dataset_report.json
+
+# Final model checkpoints/scalers in models/final_run are intentionally tracked.
